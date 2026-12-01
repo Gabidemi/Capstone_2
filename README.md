@@ -1,7 +1,10 @@
 # Project Basic Info
 Name: Gbolahan Abidemi
+
 Sales Territory: Colorado and New York
+
 Region: EAST and WEST Region
+
 Territory Managers: See Ellefson and Jim Heck
 
 
