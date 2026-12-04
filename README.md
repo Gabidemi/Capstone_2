@@ -8,7 +8,7 @@ Region: EAST and WEST Region
 Territory Managers: See Ellefson and Jim Heck
 
 
-# Project Questions:
+# Project Questions to answer in Python Notebook:
 ∗ Who are the territory managers for the sales territories assigned? What are the store IDs and cities for the stores in each assigned sales territory?
 
 ∗ What is monthly total revenue for in-store sales in each of the two sales territories, over the full period covered by the data?
@@ -21,3 +21,9 @@ Territory Managers: See Ellefson and Jim Heck
 there be opportunity for growth?
 
 ∗ What is your recommendation for where to focus marketing attention in the next quarter?
+
+
+# Video Link:
+Link: 
+
+
